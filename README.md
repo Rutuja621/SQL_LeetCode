@@ -45,4 +45,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1115-print-foobar-alternately](https://github.com/Rutuja621/SQL_LeetCode/tree/master/1115-print-foobar-alternately) |
 | [1195-fizz-buzz-multithreaded](https://github.com/Rutuja621/SQL_LeetCode/tree/master/1195-fizz-buzz-multithreaded) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/Rutuja621/SQL_LeetCode/tree/master/0125-valid-palindrome) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/Rutuja621/SQL_LeetCode/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
