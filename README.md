@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Rutuja621/SQL_LeetCode/tree/master/0053-maximum-subarray) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Rutuja621/SQL_LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Math
 |  |
@@ -53,4 +54,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Rutuja621/SQL_LeetCode/tree/master/0125-valid-palindrome) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Rutuja621/SQL_LeetCode/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Rutuja621/SQL_LeetCode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
